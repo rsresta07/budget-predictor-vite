@@ -20,6 +20,7 @@ import {
   type Transaction,
 } from "./api";
 import { TransactionModal } from "./components/TransactionModal";
+import { BudgetPredictionPanel } from "./components/BudgetPredictionPanel";
 import { Login } from "./Login";
 
 // Colors for the pie chart
@@ -208,6 +209,11 @@ function App() {
             {transactions.length}
           </p>
         </GlassCard>
+      </div>
+
+      {/* Next Month Budget & Expense Predictor */}
+      <div className="mb-8">
+        <BudgetPredictionPanel onImported={() => refetch()} />
       </div>
 
       {/* Main Content Grid */}
